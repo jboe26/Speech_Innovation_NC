@@ -1,0 +1,21 @@
+{
+  "name": "speech_innovation_nc",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jboe26/Speech_Innovation_NC.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jboe26/Speech_Innovation_NC/issues"
+  },
+  "homepage": "https://github.com/jboe26/Speech_Innovation_NC#readme"
+}
